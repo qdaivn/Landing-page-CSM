@@ -266,7 +266,7 @@ footer li b{color:#fff;display:block;font-size:13px;letter-spacing:.04em}
  <h2>Sau 90 phút, cả nhà có gì?</h2>
  <div class="g3">
   <div class="tk rv"><div class="k">01</div><h3>Bức tranh thật về Florida</h3><p>Khí hậu, mùa bão, các vùng người Việt hay chọn, chi phí sinh hoạt – nghe từ người đang sống ở đó.</p></div>
-  <div class="tk rv"><div class="k">02</div><h3>Checklist chuẩn bị</h3><p>Tặng file PDF “Chuẩn bị trước khi sang Florida” cuối buổi: giấy tờ, nhà, xe, trường cho con.</p></div>
+  <div class="tk rv"><div class="k">02</div><h3>Hỏi đáp trực tiếp</h3><p>Đặt câu hỏi riêng của gia đình mình cho diễn giả và chuyên gia di trú trong 20 phút hỏi đáp.</p></div>
   <div class="tk rv"><div class="k">03</div><h3>Tư vấn 1-1 miễn phí</h3><p>Câu hỏi riêng về hồ sơ EB-3 được hẹn tư vấn 1-1 với AZURA sau buổi hội thảo.</p></div>
  </div>
 </div></section>
@@ -384,7 +384,7 @@ const G=[
  ["0:49 – 0:59","Đời sống và văn hóa",L,["Thủ tục đầu tiên: số an sinh xã hội (SSN), tài khoản ngân hàng, số điện thoại, bằng lái xe Florida","Mua xe, bảo hiểm xe; bảo hiểm sức khỏe và bác sĩ gia đình","Xây dựng lịch sử tín dụng (credit) từ con số 0","Cộng đồng người Việt: chợ, chùa, nhà thờ, hội đoàn","Văn hóa công sở và trường học: đúng giờ, giao tiếp trực tiếp, quyền riêng tư"],"Mới sang làm giấy tờ gì trước tiên? Đi khám bệnh có đắt không?"],
  ["0:59 – 1:05","Chia sẻ thật",L,["3 điều ước mình biết trước khi sang","Những sai lầm hay gặp trong 6 tháng đầu: tài chính, nhà, xe, giấy tờ","Một câu chuyện của gia đình diễn giả"],"Điều gì khó nhất trong năm đầu? Nếu làm lại, sẽ chuẩn bị gì khác?"],
  ["1:05 – 1:25","Hỏi đáp",LA,["Câu hỏi gom theo 5 nhóm: Nhà · Trường · Việc làm · Đời sống · Hồ sơ EB-3","Câu hỏi gửi trước qua phiếu đăng ký được ưu tiên","Câu hỏi hồ sơ cá nhân: hẹn tư vấn 1-1"],""],
- ["1:25 – 1:30","Kết thúc",A,["Tóm tắt 5 ý chính","Tặng checklist “Chuẩn bị trước khi sang Florida” (PDF)","Mời đặt lịch tư vấn 1-1"],""]
+ ["1:25 – 1:30","Kết thúc",A,["Tóm tắt 5 ý chính","Mời đặt lịch tư vấn 1-1"],""]
 ];
 document.getElementById('ag').innerHTML=G.map((g,i)=>'<div class="it'+(i==1?' op':'')+'"><button aria-expanded="'+(i==1)+'" id="ag'+i+'"><span class="tm">'+g[0]+'</span><h3>'+(i+1)+'. '+g[1]+'<span class="sp">'+g[2]+'</span></h3><span class="pl">+</span></button><div class="ct"><ul>'+g[3].map(x=>'<li>'+x+'</li>').join('')+'</ul>'+(g[4]?'<p><b>Câu hỏi mẫu:</b> '+g[4]+'</p>':'')+'</div></div>').join('');
 document.getElementById('ag').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const it=b.parentElement;const o=it.classList.toggle('op');b.setAttribute('aria-expanded',o)});
